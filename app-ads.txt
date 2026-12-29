@@ -1,0 +1,3 @@
+# Google AdMob
+google.com, pub-3630056248230491, DIRECT, f08c47fec0942fa0
+# Unity Ads and LevelPlay: add the full list from the Unity dashboard here
